@@ -1,0 +1,10 @@
+/* Global helper classes */
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.prevent-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
